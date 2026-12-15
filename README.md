@@ -47,6 +47,6 @@ A full-featured online learning and digital classroom Flutter application built 
 ## 💼 Custom App & Website Development
 Need a custom Android/iOS mobile app or business website built from scratch?
 - 🌐 **Portfolio & Live Demos:** https://kumarsharmarahul9060-lang.github.io/nitvid-portfolio/
-- 🛒 **Full Gumroad Source Code Store:** `https://sharmarahul7.gumroad.com`
+- 🛒 **Full Gumroad Source Code Store:** `https://sharmarahul7.gumroad.com
 - 💬 **WhatsApp Direct:** +91 9693059996
 - 📧 **Email:** rahul.kumarsharma6966@gmail.com
